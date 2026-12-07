@@ -1,4 +1,3 @@
-For example:
 /**
  * Contains the bidding strategies used by the auction AI.
  *
